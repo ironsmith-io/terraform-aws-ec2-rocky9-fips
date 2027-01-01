@@ -97,7 +97,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
-      - uses: bridgecrewio/checkov-action@v12.3136.0
+      - uses: bridgecrewio/checkov-action@v12.3156.0
         with:
           directory: .
           framework: terraform
@@ -121,7 +121,7 @@ jobs:
         run: |
           go build ./...
           go vet ./...
-      - uses: golangci/golangci-lint-action@v9
+      - uses: golangci/golangci-lint-action@v10
         with:
           version: v2.12.2 # keep in sync with local `golangci-lint version`
           working-directory: test
